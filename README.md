@@ -17,8 +17,7 @@
 6. Clique em _Create_
    <img width="841" height="934" alt="Image" src="https://github.com/user-attachments/assets/dee432f7-ede5-49ad-b841-580a21cb40f0" />
 
-
-7. Para atualizar a lista de _Resource Groups_, selecione _Update_ no menu superior. Para abrir o grupo de recursos recém-criado, selecione-o na lista. Ou selecione Notificação (o ícone de sino) no topo e selecione Ir para o grupo de recursos para abrir o grupo de recursos recém-criado.
+7. Para atualizar a lista de _Resource Groups_, selecione _Refresh_ no menu superior. Para abrir o grupo de recursos recém-criado, selecione-o na lista. Ou selecione Notificação (o ícone de sino) no topo e selecione Ir para o grupo de recursos para abrir o grupo de recursos recém-criado.
   <img width="736" height="469" alt="Image" src="https://github.com/user-attachments/assets/9c2e5dd9-0420-4d4e-82a1-4e1239d17e7c" />
 
 
