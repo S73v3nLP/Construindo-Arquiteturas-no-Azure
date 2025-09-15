@@ -1,5 +1,5 @@
 ## Construindo-Arquiteturas-no-Azure
-### Laboratório 04 COnstrução de um Grupo de Recursos no Portal Azure
+### Laboratório 04 Construção de um Grupo de Recursos no Portal Azure
 
 1. Faça login no portal do Azure
 2. Selecione _Resouce Groups_.
